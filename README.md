@@ -1,5 +1,7 @@
 # Just Make Sync
 
+[![Build and Test](https://github.com/xfrr/just-make-syncer/actions/workflows/go.yml/badge.svg)](https://github.com/xfrr/just-make-syncer/actions/workflows/go.yml)
+
 Just Make Sync is a simple tool to synchronize Justfile and Makefile. It allows you to keep both files in sync with each other, so you can use either one without worrying about the other.
 
 ## Installation
